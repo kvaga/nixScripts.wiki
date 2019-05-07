@@ -18,7 +18,7 @@ for f in $(find $FOLDER -type f);
         do
         echo "The [$f] file was found";
         mv $f $f.old;
-        sed -e "s///" $f.old > $f;
+        sed -e "s/^M//" $f.old > $f;
         rm -f $f.old ;
 done;
 ```
