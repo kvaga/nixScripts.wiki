@@ -12,3 +12,13 @@ You can also do it inside Emacs. To do so, follow these steps:
 Go to the beginning of the document
 Type: M-x replace-string RET C-q C-m RET RET
 where "RET" means <press the return key> and C-q and C-m mean <hold the CTRL key and press the m (or q) key>.
+```bash
+FOLDER="/tmp/temp"
+for f in $(find $FOLDER -type f);
+        do
+        echo "The [$f] file was found";
+        mv $f $f.old;
+        sed -e "s///" $f.old > $f;
+        rm $f.old ;
+done;
+```
