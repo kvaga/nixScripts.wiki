@@ -22,3 +22,8 @@ for f in $(find $FOLDER -type f);
         rm -f $f.old ;
 done;
 ```
+или
+
+```bash
+sed -i -e ‘s/\r$//’ script.sh
+```
