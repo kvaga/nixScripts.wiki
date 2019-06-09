@@ -27,3 +27,7 @@ done;
 ```bash
 sed -i -e ‘s/\r$//’ script.sh
 ```
+
+### Настройка Vi
+set nocompatible
+set backspace=indent,eol,start
