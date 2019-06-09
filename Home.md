@@ -29,5 +29,8 @@ sed -i -e ‘s/\r$//’ script.sh
 ```
 
 ### Настройка Vi
+vi ~/.vimrc
+```
 set nocompatible
 set backspace=indent,eol,start
+```
