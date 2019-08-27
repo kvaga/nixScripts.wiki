@@ -8,3 +8,11 @@ $ sudo apt install update-manager-core
 $ sudo do-release-upgrade
 $ lsb_release -a
 ```
+### Mount usb
+```bash
+sudo fdisk -l
+mkdir -p /media/usb
+sudo mount /dev/sdb /media/usb
+...
+sudo umount /media/USB
+```
