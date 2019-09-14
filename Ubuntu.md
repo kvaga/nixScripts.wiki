@@ -19,8 +19,9 @@ sudo umount /media/USB
 
 ### Решение проблемы DNS при использовании wifi с расшаренной точки доступа
 ```
-# sudo vi /etc/network/interfaces
+# sudo vi /etc/resolv.conf
 ...
-dns-nameserver 8.8.8.8
+nameserver 8.8.8.8
+options edns0
 ...
 ```
