@@ -25,3 +25,12 @@ nameserver 8.8.8.8
 options edns0
 ...
 ```
+
+### TP-Link wifi point
+```
+wget https://github.com/lwfinger/rtl8188eu && \
+cd rtl8188eu/ && \
+make all && \
+sudo make install
+```
+Добавить usb устройство в настройках Virtual Box
