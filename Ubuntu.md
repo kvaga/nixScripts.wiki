@@ -33,4 +33,4 @@ cd rtl8188eu/ && \
 make all && \
 sudo make install
 ```
-Добавить usb устройство в настройках Virtual Box
+Добавить usb устройство в настройках Virtual Box и повторно вставить устройство
