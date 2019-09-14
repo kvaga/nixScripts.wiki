@@ -16,3 +16,11 @@ sudo mount /dev/sdb /media/usb
 ...
 sudo umount /media/USB
 ```
+
+### Решение проблемы DNS при использовании wifi с расшаренной точки доступа
+```
+# sudo vi /etc/network/interfaces
+...
+dns-nameserver 8.8.8.8
+...
+```
