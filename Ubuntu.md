@@ -34,3 +34,8 @@ make all && \
 sudo make install
 ```
 Добавить usb устройство в настройках Virtual Box и повторно вставить устройство
+
+### Benchmark
+```
+# sysbench --test=cpu --cpu-max-prime=20000 run
+```
