@@ -34,3 +34,36 @@ vi ~/.vimrc
 set nocompatible
 set backspace=indent,eol,start
 ```
+
+### Iptables
+Lookup the open port：
+```bash
+iptables -L -n
+```
+Add new open port：
+```bash
+//open 8080 port
+iptables -I IN_public_allow -p tcp --dport 8080 -j ACCEPT
+```
+Open all ports：
+```bash
+iptables -I IN_public_allow 1 -j ACCEPT
+```
+Delete specific rule: 
+```bash
+$ sudo iptables -L --line-numbers
+[secondary_output Example Output: Rules with Line Numbers]
+Chain INPUT (policy DROP)
+num  target     prot opt source               destination
+1    ACCEPT     all  --  anywhere             anywhere             ctstate RELATED,ESTABLISHED
+2    ACCEPT     all  --  anywhere             anywhere
+3    DROP       all  --  anywhere             anywhere             ctstate INVALID
+4    UDP        udp  --  anywhere             anywhere             ctstate NEW
+5    TCP        tcp  --  anywhere             anywhere             tcp flags:FIN,SYN,RST,ACK/SYN ctstate NEW
+6    ICMP       icmp --  anywhere             anywhere             ctstate NEW
+7    REJECT     udp  --  anywhere             anywhere             reject-with icmp-port-unreachable
+8    REJECT     tcp  --  anywhere             anywhere             reject-with tcp-reset
+9    REJECT     all  --  anywhere             anywhere             reject-with icmp-proto-unreachable
+10   ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:ssh ctstate NEW,ESTABLISHED
+...
+```
